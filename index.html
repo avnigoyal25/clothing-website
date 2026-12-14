@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>rt trends</title>
+  <link rel="icon" href="images/logo/6604707edb5ec.jpeg" />
+
+  <!-- Google Fonts used by the storefront -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Lobster+Two:wght@400;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Line Awesome Icons -->
+  <link rel="stylesheet" href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css" />
+
+  <!-- Storefront Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Header Wrapper -->
+  <div class="web_header">
+    <div class="canvas-block">
+
+      <!-- Top Announcement Bar -->
+      <div class="top-header">
+        <div class="top-header-inner px-container">
+          <div class="top-header-row">
+            <div class="customer-care">
+              <a class="care-link" href="mailto:rttrends2@gmail.com">
+                <span class="icon"><i class="la la-envelope"></i></span>
+                <span class="care-text f_12">rttrends2@gmail.com</span>
+              </a>
+              <a class="care-link" href="tel:6352322553">
+                <span class="icon"><i class="la la-phone"></i></span>
+                <span class="care-text f_12">6352322553</span>
+              </a>
+            </div>
+
+            <div class="announcement-bar">
+              <span class="announcement-text">Free shipping. Easy Exchange Available.</span>
+            </div>
+
+            <div class="social-login" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Navigation Header (Header Type 2) -->
+      <header class="header_6 header_type_web" id="header_type_5">
+        <div class="navbar main-header" id="mainHeader">
+          <div class="header-inner">
+            <div class="navbar-header logo_heder">
+              <span class="header_bar" id="mobileMenuOpen" role="button" tabindex="0" aria-label="Open menu">
+                <i class="las la-bars"></i>
+              </span>
+              <a class="navbar-brand" href="#top" id="brandLogoLink">
+                <img src="images/logo/6604707edb5ec.jpeg" alt="rt trends logo" />
+              </a>
+              <div class="menu-overlay" id="menuOverlay"></div>
+            </div>
+
+            <ul class="ul_menu" id="mainNavMenu">
+              <li class="header_bar mobile-menu-head">
+                <h6>MENU</h6>
+                <p id="mobileMenuClose" role="button" tabindex="0" aria-label="Close menu">
+                  <i class="las la-times"></i>
+                </p>
+              </li>
+              <li><a href="#top" data-nav="home">Home</a></li>
+              <li><a href="#shop" data-nav="shop">Shop</a></li>
+              <li class="category_hover">
+                <a href="#categories" data-nav="category">Category</a>
+                <div class="category_dropdown" id="headerCategoryDropdown">
+                  <!-- Populated from categories -->
+                </div>
+              </li>
+            </ul>
+
+            <div class="attr-nav">
+              <ul>
+                <li id="headerSearchToggle" title="Search products" role="button" tabindex="0" aria-label="Open search">
+                  <span><i class="las la-search"></i></span>
+                </li>
+                <div class="header_6_search_box" id="headerSearchBox">
+                  <i class="las la-search" id="headerSearchSubmit" role="button" tabindex="0" aria-label="Submit search"></i>
+                  <input type="text" id="headerSearchInput" placeholder="Search products..." aria-label="Search products" />
+                  <span id="headerSearchClose" role="button" tabindex="0" aria-label="Close search">✕</span>
+                </div>
+                <li class="user_menu_wrapper" id="userMenuBtn" title="Account">
+                  <span><i class="las la-user"></i></span>
+                  <div class="user_dropdown" id="userDropdown">
+                    <ul>
+                      <li data-toast="Signed in as Guest">Profile</li>
+                      <li data-toast="No recent orders">Orders</li>
+                      <li data-toast="Wishlist synced">Wishlist</li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="hide_mobile_view" id="wishlistHeaderBtn" title="Wishlist" role="button" tabindex="0" aria-label="Toggle wishlist filter">
+                  <span><i class="lar la-heart"></i></span>
+                </li>
+                <li class="position-relative" id="cartOpenBtn" title="Shopping Bag" role="button" tabindex="0" aria-label="Open shopping cart">
+                  <span><i class="las la-shopping-bag"></i></span>
+                  <span class="badge badge_cart" id="cartBadgeCount">0</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </header>
+
+    </div>
+  </div>
+
+  <!-- Main Shop Content -->
+  <main class="website_main_box" id="shop">
+    <div class="container pt-3 all_product">
+      <div class="shop-row">
+
+        <!-- Left Filter Sidebar -->
+        <aside class="shop-sidebar-col">
+          <div class="filter-overlay" id="filterOverlay"></div>
+          <div class="side_filter" id="sideFilter">
+            <div class="filter_head">
+              <div class="just_filter">
+                <h4>FILTER</h4>
+                <span class="filter_close" id="filterCloseBtn" role="button" tabindex="0" aria-label="Close filters">
+                  <i class="las la-times" id="filter_close_btn"></i>
+                </span>
+              </div>
+              <h6 class="hide_mobile clear-all-link" id="clearAllDesktop">Clear all</h6>
+            </div>
+
+            <div>
+              <!-- Active Filter Chips -->
+              <div class="show_filter" id="activeFilterChips">
+                <!-- Populated dynamically -->
+              </div>
+
+              <!-- Categories Accordion -->
+              <div class="accordion-item">
+                <h2 class="accordion-header mt-1 mb-2">CATEGORIES</h2>
+                <div class="accordion-body">
+                  <div class="category-search mb-2">
+                    <i class="las la-search" aria-hidden="true"></i>
+                    <input type="search" class="category-search-input" id="categorySearchInput" placeholder="Search categories" aria-label="Search categories" />
+                    <button type="button" class="category-search-clear" id="categorySearchClear" aria-label="Clear category search" hidden>
+                      <i class="las la-times" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                  <div class="all_product_cat_brows">
+                    <ul id="categoryChecklist">
+                      <!-- Populated dynamically -->
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Size Accordion -->
+              <div class="accordion-item">
+                <h2 class="accordion-header size-toggle-header" id="sizeToggleHeader" role="button" tabindex="0" aria-expanded="false">
+                  <span>SIZE</span>
+                  <span class="size-toggle-icon"><i class="las la-plus-circle" id="sizeToggleIcon"></i></span>
+                </h2>
+                <div class="accordion-body" id="sizeAccordionBody" hidden>
+                  <div class="all_product_cat_brows">
+                    <ul id="sizeChecklist">
+                      <!-- Populated dynamically -->
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Price Range Filter -->
+              <div class="accordion-item mt-4">
+                <h2 class="accordion-header mb-3">PRICE</h2>
+                <div class="accordion-body">
+                  <div class="price-range-area p-2">
+                    <div class="dual-range-wrap" id="priceRangeWrap">
+                      <div class="range-track" id="priceRangeTrack">
+                        <div class="range-fill" id="priceRangeFill"></div>
+                      </div>
+                      <input type="range" id="priceMinSlider" min="0" max="20000" step="100" value="0" aria-label="Minimum price" />
+                      <input type="range" id="priceMaxSlider" min="0" max="20000" step="100" value="20000" aria-label="Maximum price" />
+                    </div>
+                    <div class="value-wrapper" id="priceRangeValue">₹0.00 to ₹20000.00</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mobile Filter Apply Bar -->
+            <div class="mobile-filter-apply" id="mobileFilterApplyBar">
+              <button type="button" class="clear-filters" id="mobileClearFiltersBtn">Clear</button>
+              <button type="button" id="mobileApplyFiltersBtn">Apply</button>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Right Product Catalog Column -->
+        <section class="shop-content-col">
+          <div class="side_product">
+            <div class="filter_top">
+              <div class="cat_serch">
+                <form id="allproducts_search_form">
+                  <input type="text" id="shopSearchInput" name="searchkeyword" class="input_form" placeholder="Search" />
+                  <span id="allproducts_search" role="button" tabindex="0" aria-label="Search">
+                    <i class="la la-search"></i>
+                  </span>
+                </form>
+              </div>
+
+              <div class="product_count">
+                <h6><strong id="total_result_cnt">481</strong> Products</h6>
+              </div>
+
+              <div class="sort_button">
+                <div class="custom-dropdown" id="sortDropdown">
+                  <div class="dropdown-selected" id="sortSelectedBtn" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false">
+                    <span id="sortSelectedLabel">Featured</span>
+                    <i class="la la-angle-down" id="sortArrowIcon"></i>
+                  </div>
+                  <ul class="dropdown-list" id="sortOptionsList" role="listbox" hidden>
+                    <li class="active" data-value="featured">Featured</li>
+                    <li data-value="price_high">Price - high to low</li>
+                    <li data-value="price_low">Price - low to high</li>
+                    <li data-value="new">Recently added</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mobile Action Bar -->
+            <div class="mobile-shop-actions">
+              <button type="button" class="mobile-filter-action" id="mobileFilterBtn">
+                <i class="la la-filter"></i>
+                <span class="mobile-filter-label">
+                  Filter
+                  <span class="active-filter-badge" id="mobileFilterBadge">1</span>
+                </span>
+              </button>
+              <button type="button" id="mobileSortBtn">
+                <i class="la la-sort"></i>Sort by
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Grid -->
+          <div class="canvas-block">
+            <div class="featured-products-grid gap-responsive word-break" id="productsGrid">
+              <!-- Populated dynamically -->
+            </div>
+
+            <div class="no-data-found" id="noDataFound" hidden>
+              <i class="las la-box-open"></i>
+              <h4>No Products Found</h4>
+              <p>Try changing your search or filters.</p>
+            </div>
+
+            <div class="div_button mt-5" id="loadMoreWrap">
+              <button type="button" class="btn btn_primary" id="loadMoreBtn">Load More Product</button>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Mobile Sort Bottom Sheet -->
+  <div class="mobile-sheet-overlay" id="mobileSortOverlay" hidden></div>
+  <section class="mobile-sort-sheet" id="mobileSortSheet" role="dialog" aria-modal="true" hidden>
+    <div class="mobile-sheet-handle"></div>
+    <div class="mobile-sheet-header">
+      <h3>Sort by</h3>
+      <button type="button" id="mobileSortCloseBtn" aria-label="Close sort options">
+        <i class="la la-times"></i>
+      </button>
+    </div>
+    <div class="mobile-sort-options" id="mobileSortOptions">
+      <button type="button" class="selected" data-value="featured">Featured <i class="la la-check"></i></button>
+      <button type="button" data-value="price_high">Price - high to low</button>
+      <button type="button" data-value="price_low">Price - low to high</button>
+      <button type="button" data-value="new">Recently added</button>
+    </div>
+  </section>
+
+  <!-- Footer (Footer Type 1) -->
+  <div class="web_footer">
+    <div class="canvas-block">
+      <footer class="footer1">
+        <div class="footer1-container">
+          <div class="footer1-main footer1-main-no-explore">
+
+            <section class="footer1-column footer1-contact">
+              <h4 class="footer1-heading">Customer care</h4>
+              <ul class="footer1-list">
+                <li class="footer1-contact-item">
+                  <span class="footer1-icon" aria-hidden="true"><i class="las la-clock"></i></span>
+                  <div>
+                    <span class="footer1-label">Store hours</span>
+                    <p>11:00 - 8:00, Monday - Saturday</p>
+                  </div>
+                </li>
+                <li class="footer1-contact-item">
+                  <span class="footer1-icon" aria-hidden="true"><i class="las la-phone"></i></span>
+                  <div>
+                    <span class="footer1-label">Call us</span>
+                    <a href="tel:6352322553">6352322553</a>
+                  </div>
+                </li>
+                <li class="footer1-contact-item">
+                  <span class="footer1-icon" aria-hidden="true"><i class="las la-envelope"></i></span>
+                  <div>
+                    <span class="footer1-label">Email us</span>
+                    <a href="mailto:rttrends2@gmail.com">rttrends2@gmail.com</a>
+                  </div>
+                </li>
+                <li class="footer1-contact-item">
+                  <span class="footer1-icon" aria-hidden="true"><i class="las la-map-marker-alt"></i></span>
+                  <div>
+                    <span class="footer1-label">Visit us</span>
+                    <p>Gujarat</p>
+                  </div>
+                </li>
+              </ul>
+            </section>
+
+            <section class="footer1-column">
+              <h4 class="footer1-heading">Help &amp; information</h4>
+              <ul class="footer1-links">
+                <li>
+                  <a href="#terms-condition">
+                    <span>Terms &amp; Conditions</span>
+                    <i class="las la-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="#privacy-policy">
+                    <span>Privacy Policy</span>
+                    <i class="las la-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="#faq">
+                    <span>Frequently Asked Questions</span>
+                    <i class="las la-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="#support">
+                    <span>Support</span>
+                    <i class="las la-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="#contact">
+                    <span>Contact us</span>
+                    <i class="las la-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </li>
+              </ul>
+            </section>
+
+            <section class="footer1-column footer1-connect">
+              <h4 class="footer1-heading">Stay connected</h4>
+              <p class="footer1-description">Follow us on social media and stay up to date.</p>
+            </section>
+
+          </div>
+
+          <div class="footer1-bottom">
+            <p>&copy; 2026 rt trends. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Product Quick-View Modal -->
+  <div class="quickview-backdrop" id="quickViewBackdrop" hidden>
+    <div class="quickview-modal" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+      <button type="button" class="quickview-close" id="qvCloseBtn" aria-label="Close product details">
+        <i class="las la-times"></i>
+      </button>
+      <div class="quickview-body">
+        <div class="quickview-img-wrap">
+          <img id="qvImage" src="" alt="" />
+        </div>
+        <div class="quickview-info">
+          <span class="qv-category">Hoodies</span>
+          <h2 id="qvTitle"></h2>
+          <div class="qv-prices">
+            <span class="qv-price" id="qvPrice"></span>
+            <span class="qv-old-price" id="qvOldPrice"></span>
+          </div>
+          <div class="qv-sizes-wrap" id="qvSizesWrap">
+            <label>Select Size</label>
+            <div class="qv-sizes" id="qvSizes"></div>
+          </div>
+          <div class="qv-actions">
+            <button type="button" class="btn btn_primary qv-add-cart" id="qvAddToCartBtn">
+              <i class="las la-shopping-cart"></i> Add to Cart
+            </button>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="qv-whatsapp-btn" id="qvWhatsappLink">
+              <i class="lab la-whatsapp"></i> Inquiry on whatsapp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopping Cart Offcanvas Drawer -->
+  <div class="offcanvas-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping Bag" hidden>
+    <div class="cart-drawer-header">
+      <h5>Shopping Bag (<span id="cartDrawerCount">0</span>)</h5>
+      <button type="button" id="cartCloseBtn" aria-label="Close bag">
+        <i class="las la-times"></i>
+      </button>
+    </div>
+    <div class="cart-drawer-body" id="cartDrawerBody">
+      <!-- Populated dynamically -->
+    </div>
+    <div class="cart-drawer-footer" id="cartDrawerFooter" hidden>
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">₹0</strong>
+      </div>
+      <a href="#" target="_blank" rel="noopener noreferrer" class="qv-whatsapp-btn" id="cartWhatsappOrderBtn">
+        <i class="lab la-whatsapp"></i> Order on WhatsApp
+      </a>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="wishlist-toast" id="toastBox" hidden>
+    <i class="las la-check-circle" id="toastIcon"></i>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
